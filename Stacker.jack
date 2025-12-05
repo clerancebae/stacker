@@ -30,6 +30,7 @@ class Stacker {
       do Output.moveCursor(15, 17);
       do Output.printString(menuStr[3]);
 
+      let key = 0;
       while (key = 0) {
         let key = Keyboard.keyPressed();
       }
